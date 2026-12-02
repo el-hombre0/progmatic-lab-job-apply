@@ -1,11 +1,4 @@
-# FROM golang:1.27.4-alpine3.24
-# WORKDIR /app
-# COPY . .
-# WORKDIR /app/cmd
-# RUN go build -o main .
-# CMD ["./main"]
-
-
+# Этап 1: сборка
 FROM golang:1.27.4-alpine3.24 AS builder
 WORKDIR /app
 COPY . .
