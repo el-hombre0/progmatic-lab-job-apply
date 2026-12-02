@@ -1,0 +1,3 @@
+services:
+  sum_combs_app:
+    build: .
